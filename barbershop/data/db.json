@@ -1,0 +1,32 @@
+{
+  "bookings": [
+    {
+      "id": 1,
+      "name": "Jordan",
+      "phone": "613-555-0181",
+      "service": "Haircut",
+      "price": 28,
+      "date": "2026-06-20",
+      "time": "9:30 AM"
+    },
+    {
+      "id": 2,
+      "name": "Marcus",
+      "phone": "613-555-0142",
+      "service": "Beard Trim",
+      "price": 18,
+      "date": "2026-06-20",
+      "time": "11:00 AM"
+    },
+    {
+      "id": 3,
+      "name": "Devon",
+      "phone": "613-555-0163",
+      "service": "Haircut + Beard",
+      "price": 42,
+      "date": "2026-06-20",
+      "time": "2:00 PM"
+    }
+  ],
+  "nextId": 4
+}
