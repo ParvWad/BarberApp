@@ -1,2 +1,14 @@
 node_modules/
+dist/
 .claude/
+
+# Local database
+barbershop/data/db.json
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
